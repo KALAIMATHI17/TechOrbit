@@ -1,6 +1,5 @@
-// Later, set this to your backend, e.g. "http://localhost:5000/api". Empty = demo mode (no server needed).
-const API_URL = "";
-
+const API_URL = "http://localhost:5000";
+const AI_API_URL = "http://127.0.0.1:8000";
 const services = [
   ["AI Chatbots","WhatsApp and website assistants that answer questions, capture leads and book appointments 24/7."],
   ["Voice AI","Tamil and English voice agents for reminders, delivery updates and customer enquiries."],
@@ -41,7 +40,12 @@ $("contactForm").onsubmit = async e => {
   if (data.type !== "demo" && !data.message.trim()) { msg.textContent = "Please add a short message."; msg.className = "err"; return; }
   try {
     if (API_URL) {
-      const r = await fetch(API_URL + "/enquiries", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) });
+      const r = await fetch(API_URL + "/api/contact", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({
+    name: data.name,
+    email: data.email,
+    service: data.type,
+    message: data.message
+}) });
       if (!r.ok) throw new Error((await r.json()).message);
     }
     msg.textContent = "Thanks! We will contact you shortly."; msg.className = "ok"; f.reset();
@@ -49,17 +53,62 @@ $("contactForm").onsubmit = async e => {
 };
 
 // Chat widget (demo replies; connect to /ai/chat later)
-const replies = { chatbot: "We build WhatsApp and website chatbots that answer customers 24/7.", voice: "Our Voice AI handles Tamil and English calls for reminders and enquiries.",
-  automat: "We automate leads, invoices, tickets and follow-ups.", price: "Pricing depends on scope. Send us an enquiry and we will quote you.", demo: "Use the Request a demo form at the bottom of the page." };
-$("chatBtn").onclick = () => { const b = $("chatBox"); b.hidden = !b.hidden; $("chatBtn").textContent = b.hidden ? "Ask Techorbit" : "Close chat"; };
+// AI Chat Widget
+$("chatBtn").onclick = () => {
+    const b = $("chatBox");
+    b.hidden = !b.hidden;
+    $("chatBtn").textContent = b.hidden
+        ? "Ask Techorbit"
+        : "Close chat";
+};
+
 $("chatForm").onsubmit = async e => {
-  e.preventDefault();
-  const q = $("chatInput").value.trim(); if (!q) return;
-  $("chatInput").value = "";
-  const log = $("chatLog"), add = (t, c) => { const p = document.createElement("p"); p.className = c; p.textContent = t; log.append(p); log.scrollTop = log.scrollHeight; };
-  add(q, "me");
-  let a;
-  if (API_URL) { try { a = (await (await fetch(API_URL + "/ai/chat", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ message: q }) })).json()).reply; } catch {} }
-  a = a || Object.entries(replies).find(([k]) => q.toLowerCase().includes(k))?.[1] || "Tell us what you want to automate and we will suggest a solution.";
-  add(a, "bot");
+    e.preventDefault();
+
+    const input = $("chatInput");
+    const q = input.value.trim();
+
+    if (!q) return;
+
+    input.value = "";
+
+    const log = $("chatLog");
+
+    const add = (text, className) => {
+        const p = document.createElement("p");
+        p.className = className;
+        p.textContent = text;
+        log.append(p);
+        log.scrollTop = log.scrollHeight;
+    };
+
+    add(q, "me");
+    add("Thinking...", "bot");
+
+    const loadingMessage = log.lastElementChild;
+
+    try {
+        const response = await fetch(AI_API_URL + "/chat", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                message: q
+            })
+        });
+
+        if (!response.ok) {
+            throw new Error("AI service error");
+        }
+
+        const data = await response.json();
+
+        loadingMessage.textContent = data.reply;
+
+    } catch (error) {
+        loadingMessage.textContent =
+            "Sorry! Our AI assistant is temporarily unavailable.";
+        console.error(error);
+    }
 };

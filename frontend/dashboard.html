@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TechOrbit | Admin Dashboard</title>
+
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>TechOrbit Admin</h1>
+
+        <button class="logout-btn" onclick="logout()">
+            Logout
+        </button>
+    </header>
+
+    <main class="container">
+
+        <h2>Dashboard Overview</h2>
+
+        <section class="cards">
+
+            <div class="card">
+                <h3>Total Enquiries</h3>
+                <p id="totalEnquiries">0</p>
+            </div>
+
+            <div class="card">
+                <h3>AI Services</h3>
+                <p>8</p>
+            </div>
+
+            <div class="card">
+                <h3>Enquiries Loaded</h3>
+                <p id="newEnquiries">0</p>
+            </div>
+
+        </section>
+
+        <h2 style="margin-top:40px;">
+            Recent Enquiries
+        </h2>
+        <input
+    type="text"
+    id="searchEnquiry"
+    placeholder="Search by name or email..."
+>
+<select id="serviceFilter">
+    <option value="">All Services</option>
+    <option value="AI Chatbots">AI Chatbots</option>
+    <option value="Voice AI">Voice AI</option>
+    <option value="Workflow Automation">Workflow Automation</option>
+    <option value="Data Analytics">Data Analytics</option>
+</select>
+
+        <div id="enquiryList">
+
+            <div class="card">
+                <p>Loading enquiries...</p>
+            </div>
+
+        </div>
+
+    </main>
+
+    <script src="admin.js"></script>
+
+</body>
+</html>
