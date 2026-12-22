@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Techorbit | AI solutions and smart automation</title>
+<meta name="description" content="Techorbit builds AI chatbots, voice agents and automation that save businesses time and cost.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#home" class="logo">Tech<span>orbit</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
+    <nav id="menu">
+      <a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact" class="btn small">Request a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="wrap hero-in">
+    <div>
+      <p class="eyebrow">AI solutions and smart automation</p>
+      <h1>AI that runs the routine work of your business</h1>
+      <p class="lead">Techorbit builds intelligent chatbots, voice agents and automation that save your team time, cut costs and keep customers answered around the clock.</p>
+      <div class="actions"><a href="#contact" class="btn">Request a demo</a><a href="#services" class="btn ghost">Explore services</a></div>
+    </div>
+    <svg viewBox="0 0 300 300" class="orbit-art" role="img" aria-label="Orbit graphic">
+      <circle cx="150" cy="150" r="30" fill="#12B5A6"/>
+      <g class="spin"><circle cx="150" cy="150" r="75" fill="none" stroke="#2A4560" stroke-width="2"/><circle cx="225" cy="150" r="9" fill="#F2A33A"/>
+      <circle cx="150" cy="150" r="125" fill="none" stroke="#2A4560" stroke-width="2"/><circle cx="150" cy="25" r="11" fill="#fff"/></g>
+    </svg>
+  </div>
+</section>
+
+<section class="strip"><div class="wrap grid3">
+  <div><h3>Automate</h3><p>Replace repetitive work with systems that run on their own.</p></div>
+  <div><h3>Understand</h3><p>Turn your data into clear, usable insight.</p></div>
+  <div><h3>Scale</h3><p>Grow without adding headcount at the same pace.</p></div>
+</div></section>
+
+<section id="about" class="block"><div class="wrap">
+  <h2>About Techorbit</h2>
+  <p class="lead dark">Techorbit is an AI solutions and smart automation company. We help businesses use artificial intelligence in practical ways: answering customers, handling paperwork and making sense of data.</p>
+  <div class="grid3 cards">
+    <article class="card"><h3>Vision</h3><p>To make intelligent automation accessible to every business, not only large enterprises.</p></article>
+    <article class="card"><h3>Mission</h3><p>To solve one real business problem at a time with AI that works reliably every day.</p></article>
+    <article class="card"><h3>Objectives</h3><p>Save measurable time and cost. Deliver fast and support every system after launch. Build AI that is accurate and secure.</p></article>
+  </div>
+  <h3 class="sub">How we work</h3>
+  <ol class="steps">
+    <li><b>Tell us the problem.</b> We learn how your business runs today.</li>
+    <li><b>We design the solution.</b> We pick the right AI and tools for the job.</li>
+    <li><b>We build and connect.</b> It plugs into your website, CRM, WhatsApp and databases.</li>
+    <li><b>We monitor and improve.</b> Monthly support keeps it accurate as you grow.</li>
+  </ol>
+</div></section>
+
+<section id="services" class="block alt"><div class="wrap">
+  <h2>Services</h2><p class="lead dark">What we build and run for you.</p>
+  <div class="grid4 cards" id="serviceList"></div>
+</div></section>
+
+<section id="industries" class="block"><div class="wrap">
+  <h2>Industries</h2><p class="lead dark">AI shaped around how each sector works.</p>
+  <div class="grid3 cards" id="industryList"></div>
+</div></section>
+
+<section id="contact" class="block dark-bg"><div class="wrap contact">
+  <div><h2>Let's automate something</h2><p>Share a few details and we will reply with a clear plan, a timeline and a quote. No obligation.</p>
+    <p class="info">hello@techorbit.com<br>Chennai, Tamil Nadu</p></div>
+  <form id="contactForm" novalidate>
+    <div class="radios">
+      <label><input type="radio" name="type" value="enquiry" checked> Enquiry</label>
+      <label><input type="radio" name="type" value="demo"> Request a demo</label>
+      <label><input type="radio" name="type" value="contact"> General message</label>
+    </div>
+    <div class="row"><input name="name" placeholder="Your name" required aria-label="Name"><input name="email" type="email" placeholder="Email" required aria-label="Email"></div>
+    <div class="row"><input name="phone" placeholder="Phone" aria-label="Phone"><input name="company" placeholder="Company" aria-label="Company"></div>
+    <select name="service" id="serviceSelect" aria-label="Service of interest"><option value="">Service of interest</option></select>
+    <textarea name="message" rows="4" placeholder="How can we help?" aria-label="Message"></textarea>
+    <button class="btn" type="submit">Send request</button>
+    <p id="formMsg" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="year"></span> Techorbit. All rights reserved.</div></footer>
+
+<div class="chat" id="chat">
+  <div class="chat-box" id="chatBox" hidden>
+    <div class="chat-log" id="chatLog" aria-live="polite"><p class="bot">Hi, I'm the Techorbit assistant. Tell me what you'd like to automate.</p></div>
+    <form id="chatForm"><input id="chatInput" placeholder="Type a question" aria-label="Chat message"><button class="btn small">Send</button></form>
+  </div>
+  <button class="btn" id="chatBtn">Ask Techorbit</button>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
