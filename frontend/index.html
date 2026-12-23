@@ -6,15 +6,16 @@
 <title>TechOrbit | AI solutions and smart automation</title>
 <meta name="description" content="TechOrbit builds AI chatbots, voice agents and automation that save businesses time and cost.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Sora:wght@500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header class="nav">
   <div class="wrap nav-in">
-    <a href="#home" class="logo">Tech<span>Orbit</span></a>
-    <button class="menu-btn" id="menuBtn" aria-label="Toggle menu" aria-expanded="false">Menu</button>
-    <nav id="menu">
+    <a href="#home" class="logo" aria-label="TechOrbit home"><span class="logo-mark" aria-hidden="true">T</span><span>Tech<span class="logo-accent">Orbit</span></span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">Menu</button>
+    <nav id="menu" aria-label="Main navigation">
       <a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact" class="btn small">Request a demo</a>
     </nav>
   </div>
@@ -24,27 +25,34 @@
 <section id="home" class="hero">
   <div class="wrap hero-in">
     <div>
-      <p class="eyebrow">AI solutions and smart automation</p>
+      <p class="eyebrow"><span class="eyebrow-dot"></span>AI solutions and smart automation</p>
       <h1>AI that runs the routine work of your business</h1>
       <p class="lead">TechOrbit builds intelligent chatbots, voice agents and automation that save your team time, cut costs and keep customers answered around the clock.</p>
       <div class="actions"><a href="#contact" class="btn">Request a demo</a><a href="#services" class="btn ghost">Explore services</a></div>
     </div>
-    <svg viewBox="0 0 300 300" class="orbit-art" role="img" aria-label="Orbit graphic">
-      <circle cx="150" cy="150" r="30" fill="#12B5A6"/>
-      <g class="spin"><circle cx="150" cy="150" r="75" fill="none" stroke="#2A4560" stroke-width="2"/><circle cx="225" cy="150" r="9" fill="#F2A33A"/>
-      <circle cx="150" cy="150" r="125" fill="none" stroke="#2A4560" stroke-width="2"/><circle cx="150" cy="25" r="11" fill="#fff"/></g>
-    </svg>
+    <div class="hero-visual" aria-label="Connected AI workflows">
+      <div class="visual-glow"></div>
+      <svg viewBox="0 0 300 300" class="orbit-art" role="img" aria-label="Abstract orbital illustration representing connected AI systems">
+        <defs><radialGradient id="coreGlow"><stop stop-color="#C3D7FF"/><stop offset="1" stop-color="#557FC4"/></radialGradient></defs>
+        <circle cx="150" cy="150" r="48" fill="#7196D1" opacity=".14"/>
+        <circle cx="150" cy="150" r="30" fill="url(#coreGlow)"/>
+        <g class="spin"><circle cx="150" cy="150" r="75" fill="none" stroke="#6683AA" stroke-width="1.5"/><circle cx="225" cy="150" r="9" fill="#F1AD70"/>
+        <circle cx="150" cy="150" r="125" fill="none" stroke="#4F6A90" stroke-width="1.5"/><circle cx="150" cy="25" r="11" fill="#E8EDF5"/></g>
+      </svg>
+      <div class="visual-note note-top"><span class="note-icon" aria-hidden="true">AI</span><span><b>Built for your workflow</b><small>Practical AI. Real outcomes.</small></span></div>
+      <div class="visual-note note-bottom"><span class="status-dot"></span><span><b>Always-on assistance</b><small>Here when your customers are</small></span></div>
+    </div>
   </div>
 </section>
 
 <section class="strip"><div class="wrap grid3">
-  <div><h3>Automate</h3><p>Replace repetitive work with systems that run on their own.</p></div>
-  <div><h3>Understand</h3><p>Turn your data into clear, usable insight.</p></div>
-  <div><h3>Scale</h3><p>Grow without adding headcount at the same pace.</p></div>
+  <div class="benefit"><span class="benefit-number">01</span><div><h3>Automate</h3><p>Replace repetitive work with systems that run on their own.</p></div></div>
+  <div class="benefit"><span class="benefit-number">02</span><div><h3>Understand</h3><p>Turn your data into clear, usable insight.</p></div></div>
+  <div class="benefit"><span class="benefit-number">03</span><div><h3>Scale</h3><p>Grow without adding headcount at the same pace.</p></div></div>
 </div></section>
 
 <section id="about" class="block"><div class="wrap">
-  <h2>About TechOrbit</h2>
+  <p class="section-kicker">A smarter way to work</p><h2>About TechOrbit</h2>
   <p class="lead dark">TechOrbit is an AI solutions and smart automation company. We help businesses use artificial intelligence in practical ways: answering customers, handling paperwork and making sense of data.</p>
   <div class="grid3 cards">
     <article class="card"><h3>Vision</h3><p>To make intelligent automation accessible to every business, not only large enterprises.</p></article>
@@ -61,17 +69,17 @@
 </div></section>
 
 <section id="services" class="block alt"><div class="wrap">
-  <h2>Services</h2><p class="lead dark">What we build and run for you.</p>
+  <p class="section-kicker">What we do</p><h2>Services</h2><p class="lead dark">What we build and run for you.</p>
   <div class="grid4 cards" id="serviceList"></div>
 </div></section>
 
 <section id="industries" class="block"><div class="wrap">
-  <h2>Industries</h2><p class="lead dark">AI shaped around how each sector works.</p>
+  <p class="section-kicker">Who we help</p><h2>Industries</h2><p class="lead dark">AI shaped around how each sector works.</p>
   <div class="grid3 cards" id="industryList"></div>
 </div></section>
 
 <section id="contact" class="block dark-bg"><div class="wrap contact">
-  <div><h2>Let's automate something</h2><p>Share a few details and we will reply with a clear plan, a timeline and a quote. No obligation.</p>
+  <div class="contact-copy"><p class="section-kicker">Start a conversation</p><h2>Let's automate something</h2><p>Share a few details and we will reply with a clear plan, a timeline and a quote. No obligation.</p>
     <p class="info">hello@techorbit.com<br>Chennai, Tamil Nadu</p></div>
   <form id="contactForm" novalidate>
     <div class="radios">
@@ -79,11 +87,11 @@
       <label><input type="radio" name="type" value="demo"> Request a demo</label>
       <label><input type="radio" name="type" value="contact"> General message</label>
     </div>
-    <div class="row"><input name="name" placeholder="Your name" required aria-label="Name"><input name="email" type="email" placeholder="Email" required aria-label="Email"></div>
-    <div class="row"><input name="phone" placeholder="Phone" aria-label="Phone"><input name="company" placeholder="Company" aria-label="Company"></div>
-    <select name="service" id="serviceSelect" aria-label="Service of interest"><option value="">Service of interest</option></select>
-    <textarea name="message" rows="4" placeholder="How can we help?" aria-label="Message"></textarea>
-    <button class="btn" type="submit">Send request</button>
+    <div class="row"><label class="field"><span>Your name</span><input name="name" placeholder="e.g. Alex Morgan" required autocomplete="name" aria-label="Name"></label><label class="field"><span>Email address</span><input name="email" type="email" placeholder="you@company.com" required autocomplete="email" aria-label="Email"></label></div>
+    <div class="row"><label class="field"><span>Phone <small>(optional)</small></span><input name="phone" placeholder="+91 98765 43210" autocomplete="tel" aria-label="Phone"></label><label class="field"><span>Company <small>(optional)</small></span><input name="company" placeholder="Your company" autocomplete="organization" aria-label="Company"></label></div>
+    <label class="field"><span>Service of interest</span><select name="service" id="serviceSelect" aria-label="Service of interest"><option value="">Choose a service</option></select></label>
+    <label class="field"><span>How can we help?</span><textarea name="message" rows="4" placeholder="Tell us a little about what you'd like to improve..." aria-label="Message"></textarea></label>
+    <button class="btn" type="submit">Send request <span aria-hidden="true">→</span></button>
     <p id="formMsg" role="status"></p>
   </form>
 </div></section>

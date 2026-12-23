@@ -25,11 +25,22 @@ services.forEach(([t]) => $("serviceSelect").add(new Option(t, t)));
 $("year").textContent = new Date().getFullYear();
 
 // Mobile menu
-$("menuBtn").onclick = () => {
-  const open = $("menu").classList.toggle("open");
-  $("menuBtn").setAttribute("aria-expanded", open);
+const menu = $("menu"), menuBtn = $("menuBtn");
+const closeMenu = () => {
+  menu.classList.remove("open");
+  menuBtn.setAttribute("aria-expanded", "false");
 };
-$("menu").onclick = () => $("menu").classList.remove("open");
+menuBtn.onclick = () => {
+  const open = menu.classList.toggle("open");
+  menuBtn.setAttribute("aria-expanded", open);
+};
+menu.onclick = closeMenu;
+document.addEventListener("keydown", e => {
+  if (e.key === "Escape" && menu.classList.contains("open")) {
+    closeMenu();
+    menuBtn.focus();
+  }
+});
 
 // Contact form
 $("contactForm").onsubmit = async e => {
