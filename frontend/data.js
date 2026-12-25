@@ -6,7 +6,7 @@
    ===================================================================== */
 
 window.TECHORBIT = {
-  API_URL: "http://localhost:5000",
+  API_URL: "https://techorbit-backend-4s4a.onrender.com",
   AI_API_URL: "https://techorbit-tgig.onrender.com",
 
   company: {
