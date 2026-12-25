@@ -31,6 +31,7 @@ app.add_middleware(
         "http://localhost:8080",
         "http://127.0.0.1:5000",
         "http://localhost:5000",
+        "https://techorbit-beige.vercel.app"
     ],
     allow_credentials=True,
     allow_methods=["*"],

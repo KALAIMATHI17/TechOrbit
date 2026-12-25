@@ -7,7 +7,7 @@
 
 window.TECHORBIT = {
   API_URL: "http://localhost:5000",
-  AI_API_URL: "http://127.0.0.1:8000",
+  AI_API_URL: "https://techorbit-tgig.onrender.com",
 
   company: {
     name: "TechOrbit",

@@ -1,5 +1,5 @@
 const API_URL = "http://localhost:5000";
-const AI_API_URL = "http://127.0.0.1:8000";
+const AI_API_URL = "https://techorbit-tgig.onrender.com";
 const services = [
   ["AI Chatbots","WhatsApp and website assistants that answer questions, capture leads and book appointments 24/7."],
   ["Voice AI","Tamil and English voice agents for reminders, delivery updates and customer enquiries."],
