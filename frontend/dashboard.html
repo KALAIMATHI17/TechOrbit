@@ -1,75 +1,74 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>TechOrbit | Admin Dashboard</title>
-
-    <link rel="stylesheet" href="dashboard.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechOrbit | Admin Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
 </head>
-
 <body>
-
-    <header class="header">
+  <header class="header">
+    <div class="header-in">
+      <div class="brand-wrap">
+        <span class="brand-dot" aria-hidden="true"></span>
         <h1>TechOrbit Admin</h1>
+      </div>
+      <div class="header-actions">
+        <a href="index.html" class="ghost-btn">View Website</a>
+        <button class="logout-btn" type="button" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </header>
 
-        <button class="logout-btn" onclick="logout()">
-            Logout
-        </button>
-    </header>
-
-    <main class="container">
-
+  <main class="container">
+    <div class="page-head">
+      <div>
         <h2>Dashboard Overview</h2>
+        <p class="sub">Review incoming enquiries and multi-service demo requests stored in MongoDB.</p>
+      </div>
+      <button type="button" class="refresh-btn" id="refreshBtn">Refresh</button>
+    </div>
 
-        <section class="cards">
+    <section class="stats-grid">
+      <div class="stat-card">
+        <h3>Total Enquiries</h3>
+        <p id="totalEnquiries">0</p>
+      </div>
+      <div class="stat-card">
+        <h3>Verified AI Services</h3>
+        <p>8</p>
+      </div>
+      <div class="stat-card">
+        <h3>Showing (Filtered)</h3>
+        <p id="newEnquiries">0</p>
+      </div>
+    </section>
 
-            <div class="card">
-                <h3>Total Enquiries</h3>
-                <p id="totalEnquiries">0</p>
-            </div>
+    <section class="controls-bar">
+      <input type="search" id="searchEnquiry" placeholder="Search by name, email, company, or message...">
+      <select id="serviceFilter" aria-label="Filter by service">
+        <option value="">All Services</option>
+        <option value="AI Chatbots">AI Chatbots</option>
+        <option value="Voice AI">Voice AI</option>
+        <option value="Smart Automation">Smart Automation</option>
+        <option value="Document and Data Automation">Document and Data Automation</option>
+        <option value="Machine Learning">Machine Learning</option>
+        <option value="Predictive Analytics">Predictive Analytics</option>
+        <option value="Software Development">Software Development</option>
+        <option value="API Integration">API Integration</option>
+        <option value="Other / Custom Requirements">Other / Custom Requirements</option>
+        <option value="Not Sure Yet">Not Sure Yet</option>
+      </select>
+    </section>
 
-            <div class="card">
-                <h3>AI Services</h3>
-                <p>8</p>
-            </div>
+    <div id="enquiryList" class="enquiry-list">
+      <div class="card"><p>Loading enquiries...</p></div>
+    </div>
+  </main>
 
-            <div class="card">
-                <h3>Enquiries Loaded</h3>
-                <p id="newEnquiries">0</p>
-            </div>
-
-        </section>
-
-        <h2 style="margin-top:40px;">
-            Recent Enquiries
-        </h2>
-        <input
-    type="text"
-    id="searchEnquiry"
-    placeholder="Search by name or email..."
->
-<select id="serviceFilter">
-    <option value="">All Services</option>
-    <option value="AI Chatbots">AI Chatbots</option>
-    <option value="Voice AI">Voice AI</option>
-    <option value="Workflow Automation">Workflow Automation</option>
-    <option value="Data Analytics">Data Analytics</option>
-</select>
-
-        <div id="enquiryList">
-
-            <div class="card">
-                <p>Loading enquiries...</p>
-            </div>
-
-        </div>
-
-    </main>
-
-    <script src="admin.js"></script>
-
+  <script src="admin.js"></script>
 </body>
 </html>

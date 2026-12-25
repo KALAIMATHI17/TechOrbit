@@ -5,7 +5,7 @@ const jwt = require("jsonwebtoken");
 const router = express.Router();
 
 const verifyAdmin = require("../middleware/authMiddleware");
-const Enquiry = require("../models/enquiry");
+const Enquiry = require("../models/Enquiry");
 
 // Admin Login
 router.post("/login", async (req, res) => {

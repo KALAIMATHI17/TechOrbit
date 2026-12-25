@@ -1,111 +1,400 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>TechOrbit | AI solutions and smart automation</title>
-<meta name="description" content="TechOrbit builds AI chatbots, voice agents and automation that save businesses time and cost.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TechOrbit — AI Solutions &amp; Smart Automation in Chennai</title>
+  <meta name="description" content="TechOrbit builds AI chatbots, Tamil & English voice AI, OCR document automation, predictive analytics, custom software, and Zoho/Tally/WhatsApp API integrations for real business workflows.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
-<body>
-<header class="nav">
-  <div class="wrap nav-in">
-    <a href="#home" class="logo" aria-label="TechOrbit home"><span class="logo-mark" aria-hidden="true">T</span><span>Tech<span class="logo-accent">Orbit</span></span></a>
-    <button class="menu-btn" id="menuBtn" type="button" aria-label="Toggle navigation" aria-controls="menu" aria-expanded="false">Menu</button>
-    <nav id="menu" aria-label="Main navigation">
-      <a href="#about">About</a><a href="#services">Services</a><a href="#industries">Industries</a><a href="#contact" class="btn small">Request a demo</a>
-    </nav>
-  </div>
-</header>
+<body id="top">
+
+<div id="siteHeaderHost"></div>
 
 <main>
-<section id="home" class="hero">
-  <div class="wrap hero-in">
-    <div>
-      <p class="eyebrow"><span class="eyebrow-dot"></span>AI solutions and smart automation</p>
-      <h1>AI that runs the routine work of your business</h1>
-      <p class="lead">TechOrbit builds intelligent chatbots, voice agents and automation that save your team time, cut costs and keep customers answered around the clock.</p>
-      <div class="actions"><a href="#contact" class="btn">Request a demo</a><a href="#services" class="btn ghost">Explore services</a></div>
+  <!-- ==================== CHAPTER 1: EDITORIAL HERO ==================== -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-meta-row">
+          <span class="kicker">Chennai, Tamil Nadu</span>
+          <span class="pill pill-cobalt">8 AI &amp; Automation Services</span>
+        </div>
+        <h1>
+          Practical AI that handles the <span class="serif-accent">routine work</span> holding your team back.
+        </h1>
+        <p class="hero-desc">
+          TechOrbit designs AI chatbots, Tamil &amp; English voice agents, OCR document pipelines, predictive dashboards, custom software, and connected API workflows — shaped around the tools your business already runs.
+        </p>
+        <div class="hero-cta-row">
+          <a href="#services" class="btn btn-primary">Explore Our Services &rarr;</a>
+          <a href="#demo" class="btn btn-outline">Request a Demo</a>
+        </div>
+        <div class="hero-facts">
+          <div class="hero-fact">
+            <b>Problem-first scoping</b>
+            <span>We study the bottleneck before suggesting any AI tool.</span>
+          </div>
+          <div class="hero-fact">
+            <b>Bilingual readiness</b>
+            <span>Voice AI built for both Tamil and English calls.</span>
+          </div>
+          <div class="hero-fact">
+            <b>Connects your stack</b>
+            <span>Zoho, Tally, WhatsApp, Google Sheets &amp; payments.</span>
+          </div>
+        </div>
+        <a href="#reality" class="scroll-cue">
+          <span class="scroll-line" aria-hidden="true"></span>
+          Scroll the story
+        </a>
+      </div>
+
+      <!-- Interactive Orbit Workflow Console -->
+      <aside class="orbit-console" aria-label="Interactive workflow architecture preview">
+        <div class="console-top">
+          <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+          <span class="console-label" id="heroConsoleLabel">AI Chatbot · WhatsApp &amp; Web</span>
+        </div>
+        <div class="console-tabs" role="tablist" aria-label="Select workflow preview">
+          <button type="button" class="console-tab active" data-flow="chatbot">AI Chatbots</button>
+          <button type="button" class="console-tab" data-flow="voice">Voice AI</button>
+          <button type="button" class="console-tab" data-flow="ocr">OCR &amp; Data</button>
+          <button type="button" class="console-tab" data-flow="api">API Sync</button>
+        </div>
+        <div class="flow-canvas">
+          <div class="flow-nodes" id="heroFlowNodes"></div>
+        </div>
+        <div class="console-foot">
+          <span>Interactive sample workflow</span>
+          <a href="service.html?s=ai-chatbots" id="heroFlowLink">Inspect this service &rarr;</a>
+        </div>
+      </aside>
     </div>
-    <div class="hero-visual" aria-label="Connected AI workflows">
-      <div class="visual-glow"></div>
-      <svg viewBox="0 0 300 300" class="orbit-art" role="img" aria-label="Abstract orbital illustration representing connected AI systems">
-        <defs><radialGradient id="coreGlow"><stop stop-color="#C3D7FF"/><stop offset="1" stop-color="#557FC4"/></radialGradient></defs>
-        <circle cx="150" cy="150" r="48" fill="#7196D1" opacity=".14"/>
-        <circle cx="150" cy="150" r="30" fill="url(#coreGlow)"/>
-        <g class="spin"><circle cx="150" cy="150" r="75" fill="none" stroke="#6683AA" stroke-width="1.5"/><circle cx="225" cy="150" r="9" fill="#F1AD70"/>
-        <circle cx="150" cy="150" r="125" fill="none" stroke="#4F6A90" stroke-width="1.5"/><circle cx="150" cy="25" r="11" fill="#E8EDF5"/></g>
-      </svg>
-      <div class="visual-note note-top"><span class="note-icon" aria-hidden="true">AI</span><span><b>Built for your workflow</b><small>Practical AI. Real outcomes.</small></span></div>
-      <div class="visual-note note-bottom"><span class="status-dot"></span><span><b>Always-on assistance</b><small>Here when your customers are</small></span></div>
+  </section>
+
+  <!-- ==================== INTEGRATIONS STRIP ==================== -->
+  <section class="tool-strip" aria-label="Supported tools and channels">
+    <div class="wrap tool-strip-in">
+      <span class="tool-strip-label">Works with tools businesses already use</span>
+      <div class="tool-chips">
+        <span class="tool-chip">WhatsApp</span>
+        <span class="tool-chip">Zoho</span>
+        <span class="tool-chip">Tally</span>
+        <span class="tool-chip">Google Sheets</span>
+        <span class="tool-chip">Payment Gateways</span>
+        <span class="tool-chip">Websites &amp; CRMs</span>
+        <span class="tool-chip">Excel / CSV</span>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="strip"><div class="wrap grid3">
-  <div class="benefit"><span class="benefit-number">01</span><div><h3>Automate</h3><p>Replace repetitive work with systems that run on their own.</p></div></div>
-  <div class="benefit"><span class="benefit-number">02</span><div><h3>Understand</h3><p>Turn your data into clear, usable insight.</p></div></div>
-  <div class="benefit"><span class="benefit-number">03</span><div><h3>Scale</h3><p>Grow without adding headcount at the same pace.</p></div></div>
-</div></section>
-
-<section id="about" class="block"><div class="wrap">
-  <p class="section-kicker">A smarter way to work</p><h2>About TechOrbit</h2>
-  <p class="lead dark">TechOrbit is an AI solutions and smart automation company. We help businesses use artificial intelligence in practical ways: answering customers, handling paperwork and making sense of data.</p>
-  <div class="grid3 cards">
-    <article class="card"><h3>Vision</h3><p>To make intelligent automation accessible to every business, not only large enterprises.</p></article>
-    <article class="card"><h3>Mission</h3><p>To solve one real business problem at a time with AI that works reliably every day.</p></article>
-    <article class="card"><h3>Objectives</h3><p>Save measurable time and cost. Deliver fast and support every system after launch. Build AI that is accurate and secure.</p></article>
-  </div>
-  <h3 class="sub">How we work</h3>
-  <ol class="steps">
-    <li><b>Tell us the problem.</b> We learn how your business runs today.</li>
-    <li><b>We design the solution.</b> We pick the right AI and tools for the job.</li>
-    <li><b>We build and connect.</b> It plugs into your website, CRM, WhatsApp and databases.</li>
-    <li><b>We monitor and improve.</b> Monthly support keeps it accurate as you grow.</li>
-  </ol>
-</div></section>
-
-<section id="services" class="block alt"><div class="wrap">
-  <p class="section-kicker">What we do</p><h2>Services</h2><p class="lead dark">What we build and run for you.</p>
-  <div class="grid4 cards" id="serviceList"></div>
-</div></section>
-
-<section id="industries" class="block"><div class="wrap">
-  <p class="section-kicker">Who we help</p><h2>Industries</h2><p class="lead dark">AI shaped around how each sector works.</p>
-  <div class="grid3 cards" id="industryList"></div>
-</div></section>
-
-<section id="contact" class="block dark-bg"><div class="wrap contact">
-  <div class="contact-copy"><p class="section-kicker">Start a conversation</p><h2>Let's automate something</h2><p>Share a few details and we will reply with a clear plan, a timeline and a quote. No obligation.</p>
-    <p class="info">hello@techorbit.com<br>Chennai, Tamil Nadu</p></div>
-  <form id="contactForm" novalidate>
-    <div class="radios">
-      <label><input type="radio" name="type" value="enquiry" checked> Enquiry</label>
-      <label><input type="radio" name="type" value="demo"> Request a demo</label>
-      <label><input type="radio" name="type" value="contact"> General message</label>
+  <!-- ==================== CHAPTER 2: THE REALITY (PROBLEM) ==================== -->
+  <section class="section reveal" id="reality">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker signal">01 &middot; The Problem</span>
+          <h2 class="sec-title">Where routine hours quietly disappear every week.</h2>
+        </div>
+        <p class="sec-lead">
+          Most businesses don't need hype. They need fewer missed WhatsApp enquiries, less invoice re-typing, cleaner handoffs between tools, and earlier visibility when something drifts off track.
+        </p>
+      </div>
+      <div class="ba-tabs" id="baTabs" role="tablist" aria-label="Workflow comparison categories"></div>
+      <div class="ba-grid" id="baGrid"></div>
     </div>
-    <div class="row"><label class="field"><span>Your name</span><input name="name" placeholder="e.g. Alex Morgan" required autocomplete="name" aria-label="Name"></label><label class="field"><span>Email address</span><input name="email" type="email" placeholder="you@company.com" required autocomplete="email" aria-label="Email"></label></div>
-    <div class="row"><label class="field"><span>Phone <small>(optional)</small></span><input name="phone" placeholder="+91 98765 43210" autocomplete="tel" aria-label="Phone"></label><label class="field"><span>Company <small>(optional)</small></span><input name="company" placeholder="Your company" autocomplete="organization" aria-label="Company"></label></div>
-    <label class="field"><span>Service of interest</span><select name="service" id="serviceSelect" aria-label="Service of interest"><option value="">Choose a service</option></select></label>
-    <label class="field"><span>How can we help?</span><textarea name="message" rows="4" placeholder="Tell us a little about what you'd like to improve..." aria-label="Message"></textarea></label>
-    <button class="btn" type="submit">Send request <span aria-hidden="true">→</span></button>
-    <p id="formMsg" role="status"></p>
-  </form>
-</div></section>
+  </section>
+
+  <!-- ==================== CHAPTER 3: COMPLETE SERVICE EXPLORER ==================== -->
+  <section class="section section-white reveal" id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">02 &middot; Explore Our Services</span>
+          <h2 class="sec-title">Eight focused capabilities — from first message to clean data.</h2>
+        </div>
+        <p class="sec-lead">
+          Select any offering to inspect what it solves, how TechOrbit builds it, a concrete sample workflow, and the technologies involved — or open its dedicated full guide.
+        </p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="Filter services by focus">
+        <button type="button" class="tab-btn active" data-cat="all">All 8 Services</button>
+        <button type="button" class="tab-btn" data-cat="customer">Customer Conversations</button>
+        <button type="button" class="tab-btn" data-cat="operations">Workflows &amp; Operations</button>
+        <button type="button" class="tab-btn" data-cat="intelligence">Data &amp; Intelligence</button>
+        <button type="button" class="tab-btn" data-cat="engineering">Platforms &amp; Integrations</button>
+      </div>
+
+      <div class="explorer-grid">
+        <div class="service-rail" id="serviceRail" aria-label="TechOrbit services list"></div>
+        <article class="svc-detail" id="serviceDetail" aria-live="polite"></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 4: INTERACTIVE SERVICE FINDER ==================== -->
+  <section class="section reveal" id="finder">
+    <div class="wrap">
+      <div class="sec-head-single">
+        <span class="kicker">03 &middot; Optional Service Finder</span>
+        <h2 class="sec-title">Not sure which service fits first?</h2>
+        <p class="sec-lead" style="margin-top:12px;">
+          Answer four short questions to narrow down the most relevant TechOrbit starting points — no email required.
+        </p>
+      </div>
+      <div class="finder-shell" id="finderBox"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 5: INDUSTRY BLUEPRINTS ==================== -->
+  <section class="section section-soft reveal" id="industries">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker signal">04 &middot; Industries We Serve</span>
+          <h2 class="sec-title">AI shaped around how each sector actually operates.</h2>
+        </div>
+        <p class="sec-lead">
+          Explore practical workflow patterns across the five industries TechOrbit supports: Healthcare, Retail, Finance &amp; Business, Manufacturing, and Agriculture.
+        </p>
+      </div>
+      <div class="ba-tabs" id="industryTabs" role="tablist" aria-label="Select industry"></div>
+      <div class="industry-panel" id="industryPanel"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 6: LIVE INTERACTIVE SAMPLE DEMOS ==================== -->
+  <section class="section section-dark reveal" id="demos">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker light">05 &middot; Interactive Sample Demonstrations</span>
+          <h2 class="sec-title">Try the concepts before booking a call.</h2>
+        </div>
+        <p class="sec-lead">
+          Click through four lightweight browser simulations illustrating how TechOrbit's core capabilities behave. Each preview is explicitly labeled as a synthetic sample scenario.
+        </p>
+      </div>
+      <div class="demo-lab-tabs" id="labTabs" role="tablist" aria-label="Select interactive demo">
+        <button type="button" class="lab-tab active" data-lab="chat">Bilingual Chat &amp; Voice</button>
+        <button type="button" class="lab-tab" data-lab="ocr">OCR Invoice Extractor</button>
+        <button type="button" class="lab-tab" data-lab="analytics">Predictive Drift Alert</button>
+        <button type="button" class="lab-tab" data-lab="api">API Event Pipeline</button>
+      </div>
+      <div class="lab-stage" id="labStage"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 7: WHY TECHORBIT ==================== -->
+  <section class="section section-white reveal" id="why">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">06 &middot; Why TechOrbit</span>
+          <h2 class="sec-title">Straight answers to the questions buyers actually ask.</h2>
+        </div>
+        <p class="sec-lead">
+          No empty buzzwords. These are the practical engineering principles guiding how TechOrbit scopes and delivers automation — shaped around real buyer concerns.
+        </p>
+      </div>
+      <div class="diff-list" id="diffList"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 8: HOW WE WORK ==================== -->
+  <section class="section reveal" id="process">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">07 &middot; How We Work</span>
+          <h2 class="sec-title">Four transparent stages from problem to working system.</h2>
+        </div>
+        <p class="sec-lead">
+          Click each stage to see what happens, what deliverables you receive, and what input we need from your team along the way.
+        </p>
+      </div>
+      <div class="process-rail" id="processRail" role="tablist" aria-label="Project delivery stages"></div>
+      <div class="proc-detail-card" id="processDetail"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 9: TRUST & TRANSPARENCY ==================== -->
+  <section class="section section-soft reveal" id="trust">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker signal">08 &middot; Trust &amp; Transparency</span>
+          <h2 class="sec-title">Credibility built on honesty, not fabricated badges.</h2>
+        </div>
+        <div>
+          <p class="sec-lead">
+            Below is a clear split between verified engineering practices active in this project today and formal policies still pending TechOrbit company sign-off.
+          </p>
+          <a href="trust.html" class="btn btn-outline btn-sm" style="margin-top:18px;">Open Full Trust Center &rarr;</a>
+        </div>
+      </div>
+      <div class="trust-grid" id="trustGrid"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 10: FAQ ==================== -->
+  <section class="section section-white reveal" id="faq">
+    <div class="wrap faq-layout">
+      <div>
+        <span class="kicker">09 &middot; Frequently Asked Questions</span>
+        <h2 class="sec-title" style="font-size:clamp(1.85rem,3vw,2.5rem);">Clear answers before we talk.</h2>
+        <p class="sec-lead" style="margin-top:12px;font-size:0.96rem;">
+          Search common questions on services, process, integrations, data handling, and demos. Unverified policy specifics are marked plainly as placeholders.
+        </p>
+        <label class="sr-only" for="faqSearch">Search FAQs</label>
+        <input id="faqSearch" class="faq-search" type="search" placeholder="Search FAQs (e.g. Tamil, Zoho, demo, data)...">
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- ==================== CHAPTER 11: MULTI-STEP DEMO STUDIO ==================== -->
+  <section class="section section-dark" id="demo">
+    <div class="wrap demo-grid">
+      <div class="demo-aside">
+        <span class="kicker light">10 &middot; Request a Demo</span>
+        <h2>Tell us what you'd like to simplify.</h2>
+        <p>
+          Select one or multiple TechOrbit services — or choose <strong style="color:#fff;">Not Sure Yet</strong> and we'll help narrow the simplest starting point. No obligation, no pressure.
+        </p>
+
+        <div class="next-steps-box">
+          <h4>What happens after you submit</h4>
+          <ol>
+            <li>Your request and all selected services are saved securely in our enquiry system.</li>
+            <li>TechOrbit reviews your workflow notes and prepares relevant examples.</li>
+            <li>We follow up by email with a proposed walkthrough, scope, and clear next steps.</li>
+          </ol>
+        </div>
+
+        <div class="contact-meta">
+          <strong style="color:#fff;">Direct Contact</strong><br>
+          hello@techorbit.com<br>
+          Chennai, Tamil Nadu
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <form id="demoForm" novalidate>
+          <div class="stepper" aria-label="Demo request progress">
+            <div class="step-ind active" data-ind="1"><span class="num">1</span><span>You</span></div>
+            <div class="step-ind" data-ind="2"><span class="num">2</span><span>Services</span></div>
+            <div class="step-ind" data-ind="3"><span class="num">3</span><span>Details</span></div>
+            <div class="step-ind" data-ind="4"><span class="num">4</span><span>Review</span></div>
+          </div>
+
+          <!-- Step 1: About You -->
+          <div data-step-pane="1">
+            <h3 style="font-size:1.3rem;margin-bottom:6px;">Tell us about yourself</h3>
+            <p style="font-size:0.89rem;color:var(--muted);margin-bottom:18px;">So we know who to send the tailored demo plan to.</p>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="dName">Full Name *</label>
+                <input id="dName" name="name" type="text" placeholder="e.g. Karthik Sundaram" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="dEmail">Work Email *</label>
+                <input id="dEmail" name="email" type="email" placeholder="you@company.com" autocomplete="email" required>
+              </div>
+            </div>
+            <div class="form-grid-2">
+              <div class="field">
+                <label for="dCompany">Company Name <small>(optional)</small></label>
+                <input id="dCompany" name="company" type="text" placeholder="Your business name" autocomplete="organization">
+              </div>
+              <div class="field">
+                <label for="dPhone">Phone Number <small>(optional)</small></label>
+                <input id="dPhone" name="phone" type="tel" placeholder="+91 98765 43210" autocomplete="tel">
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 2: Select ALL Services -->
+          <div data-step-pane="2" hidden>
+            <h3 style="font-size:1.3rem;margin-bottom:6px;">Which service(s) do you want to explore?</h3>
+            <p style="font-size:0.89rem;color:var(--muted);margin-bottom:14px;">Select one or multiple offerings — every choice is saved properly.</p>
+            <div class="svc-picker" id="svcPicker"></div>
+
+            <div class="field" id="customReqWrap" hidden>
+              <label for="dCustom">Describe your custom requirement *</label>
+              <textarea id="dCustom" placeholder="Tell us about the process or custom system you have in mind..."></textarea>
+            </div>
+
+            <div id="notSureNote" hidden style="padding:12px 14px;border-radius:10px;background:var(--cobalt-soft);border:1px solid #c7d7fb;font-size:0.86rem;color:#1e3a8a;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;">
+              <span>Want instant guidance picking the right TechOrbit service?</span>
+              <button type="button" class="btn btn-accent btn-sm" id="notSureAskBtn">Ask AI Assistant</button>
+            </div>
+          </div>
+
+          <!-- Step 3: Dynamic Requirements -->
+          <div data-step-pane="3" hidden>
+            <h3 style="font-size:1.3rem;margin-bottom:6px;">Share your requirements</h3>
+            <p style="font-size:0.89rem;color:var(--muted);margin-bottom:16px;">Optional follow-up prompts tailored to the service(s) you chose.</p>
+            <div id="dynamicServiceFields"></div>
+            <div class="field">
+              <label for="dFormat">Preferred Demo Format</label>
+              <select id="dFormat" name="demoFormat">
+                <option value="Live video walkthrough">Live video walkthrough</option>
+                <option value="Email plan &amp; sample flow">Email plan &amp; sample flow first</option>
+                <option value="Phone call discovery">Phone call discovery</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="dMessage">Project Requirements <small>(optional but helpful)</small></label>
+              <textarea id="dMessage" name="message" placeholder="Tell us what currently takes the most manual effort, or which tools you use today..."></textarea>
+            </div>
+          </div>
+
+          <!-- Step 4: Review & Submit -->
+          <div data-step-pane="4" hidden>
+            <h3 style="font-size:1.3rem;margin-bottom:6px;">Review your request</h3>
+            <p style="font-size:0.89rem;color:var(--muted);margin-bottom:16px;">Confirm your details below, then submit to our backend.</p>
+            <div class="review-box" id="demoReview"></div>
+            <p style="font-size:0.78rem;color:var(--muted);">
+              Your details are submitted directly to TechOrbit's backend endpoint (<code>/api/contact</code>). No confirmation is shown unless the server actually saves the record.
+            </p>
+          </div>
+
+          <div id="demoFeedback" class="form-feedback error" role="alert" hidden></div>
+
+          <div class="demo-nav">
+            <button type="button" class="btn btn-outline btn-sm" id="demoPrevBtn" hidden>&larr; Back</button>
+            <span style="flex:1"></span>
+            <button type="button" class="btn btn-primary" id="demoNextBtn">Continue &rarr;</button>
+            <button type="submit" class="btn btn-accent" id="demoSubmitBtn" hidden>Submit Demo Request</button>
+          </div>
+        </form>
+
+        <!-- Genuine Success Receipt -->
+        <div id="demoReceipt" class="receipt-panel" hidden>
+          <div class="receipt-icon" aria-hidden="true">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+          </div>
+          <span class="pill pill-emerald" id="receiptRef">Confirmed</span>
+          <h3 style="margin-top:14px;font-size:1.55rem;">Demo request received</h3>
+          <p id="receiptSummary" style="color:var(--muted);margin:12px auto 22px;max-width:440px;"></p>
+          <button type="button" class="btn btn-outline btn-sm" id="demoResetBtn">Submit Another Request</button>
+        </div>
+      </div>
+    </div>
+  </section>
 </main>
 
-<footer><div class="wrap">© <span id="year"></span> Techorbit. All rights reserved.</div></footer>
+<div id="siteFooterHost"></div>
 
-<div class="chat" id="chat">
-  <div class="chat-box" id="chatBox" hidden>
-    <div class="chat-log" id="chatLog" aria-live="polite"><p class="bot">Hi, I'm the Techorbit assistant. Tell me what you'd like to automate.</p></div>
-    <form id="chatForm"><input id="chatInput" placeholder="Type a question" aria-label="Chat message"><button class="btn small">Send</button></form>
-  </div>
-  <button class="btn" id="chatBtn">Ask Techorbit</button>
-</div>
-<script src="script.js"></script>
+<script src="data.js"></script>
+<script src="chrome.js"></script>
+<script src="app.js"></script>
+<script src="assistant.js"></script>
 </body>
 </html>

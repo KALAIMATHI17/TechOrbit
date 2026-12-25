@@ -1,25 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TechOrbit | Admin Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <main class="login-shell">
+    <a href="index.html" class="back-link">&larr; Back to TechOrbit website</a>
+    <div class="login-card">
+      <div class="brand-row">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="3.2" fill="currentColor" stroke="none"></circle>
+            <ellipse cx="12" cy="12" rx="9" ry="4.5" transform="rotate(-24 12 12)"></ellipse>
+          </svg>
+        </span>
+        <span class="brand-name">Tech<span>Orbit</span></span>
+      </div>
+      <h1>Admin Portal</h1>
+      <p class="subtitle">Sign in to review enquiries and multi-service demo requests.</p>
 
-
-\<!DOCTYPE html>
-
-\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>TechOrbit | Admin Login\</title>     \<link rel="stylesheet" href="admin.css"> \</head> \<body>     \<div class="login-container">         \<h1>TechOrbit\</h1>         \<p>Admin Portal\</p>
-
-```
-    <form id="loginForm">
+      <form id="loginForm">
         <label for="password">Admin Password</label>
         <input
-            type="password"
-            id="password"
-            placeholder="Enter admin password"
-            required
+          type="password"
+          id="password"
+          placeholder="Enter admin password"
+          autocomplete="current-password"
+          required
         >
-        <button type="submit">Login</button>
-        <p id="message"></p>
-    </form>
-</div>
+        <button type="submit" id="loginBtn">Sign In</button>
+        <p id="message" role="status"></p>
+      </form>
+    </div>
+  </main>
 
-<script src="login.js"></script>
-```
-
-\</body>
-\</html>
+  <script src="login.js"></script>
+</body>
+</html>

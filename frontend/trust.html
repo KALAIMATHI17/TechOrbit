@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trust Center &amp; Sample Blueprints | TechOrbit</title>
+  <meta name="description" content="Transparent overview of TechOrbit's engineering security practices, data handling expectations, placeholder disclosures, and sample project blueprints.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+<div id="siteHeaderHost"></div>
+
+<main>
+  <section class="service-hero">
+    <div class="wrap">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span>/</span>
+        <span style="color:#fff;">Trust Center &amp; Blueprints</span>
+      </nav>
+      <span class="kicker light">Trust &amp; Transparency</span>
+      <h1>Built to be verified, not taken on faith.</h1>
+      <p class="lead">
+        We believe buyers deserve honesty about what is implemented today, what is configured per engagement, and what policies still require formal company approval before publication.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section-white">
+    <div class="wrap">
+      <div class="sec-head-single">
+        <span class="kicker">Security &amp; Disclosure Matrix</span>
+        <h2 class="sec-title">Verified practices vs. items pending sign-off.</h2>
+      </div>
+      <div class="trust-grid" id="trustCenterGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="wrap">
+      <div class="sec-head-single">
+        <span class="kicker signal">Sample Project Blueprints</span>
+        <h2 class="sec-title">Reference architectures (clearly labeled demos).</h2>
+        <p class="sec-lead" style="margin-top:12px;">
+          Because TechOrbit does not publish unverified third-party client logos or fabricated outcome statistics here, below are transparent internal/reference architecture blueprints showing how our services actually fit together.
+        </p>
+      </div>
+      <div class="detail-2col">
+        <div class="info-card">
+          <span class="pill pill-cobalt">Reference Blueprint 01 &middot; Actual Repository Architecture</span>
+          <h3>TechOrbit Enquiry, AI Chat &amp; Admin Portal</h3>
+          <p>The working full-stack application powering this very website: responsive frontend, Node.js/Express REST API, MongoDB Enquiry schema supporting multi-service demo capture, JWT + bcrypt admin authentication, and Python FastAPI Gemini microservice.</p>
+          <div class="svc-tech-row">
+            <span class="pill">HTML / CSS / JS</span><span class="pill">Node.js + Express</span><span class="pill">MongoDB</span><span class="pill">FastAPI + Gemini</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="pill pill-signal">Reference Blueprint 02 &middot; Sample Industry Flow</span>
+          <h3>Clinic WhatsApp + Tamil/English Reminder System</h3>
+          <p>Illustrative healthcare workflow combining an AI Chatbot for web/WhatsApp slot capture, scheduled Tamil &amp; English Voice AI confirmation calls, and a structured daily status sheet so receptionists handle only reschedules and exceptions.</p>
+          <div class="svc-tech-row">
+            <span class="pill">AI Chatbots</span><span class="pill">Voice AI (TA/EN)</span><span class="pill">Smart Automation</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="pill pill-signal">Reference Blueprint 03 &middot; Sample Finance Flow</span>
+          <h3>Automated Supplier Invoice-to-Excel Pipeline</h3>
+          <p>Illustrative document automation pattern converting scanned bills and PDFs via OCR + AI extraction into validated spreadsheet rows — routing blurry fields or mismatched totals to a quick human review queue.</p>
+          <div class="svc-tech-row">
+            <span class="pill">OCR Pipelines</span><span class="pill">Document Automation</span><span class="pill">Excel / CSV</span>
+          </div>
+        </div>
+        <div class="info-card">
+          <span class="pill pill-signal">Reference Blueprint 04 &middot; Sample Commerce Flow</span>
+          <h3>Zoho, Tally, Payments &amp; WhatsApp Sync</h3>
+          <p>Illustrative integration design where a single order or payment webhook updates CRM records, logs clean rows to Google Sheets, prepares accounting data for Tally, and sends a customer confirmation on WhatsApp.</p>
+          <div class="svc-tech-row">
+            <span class="pill">API Integration</span><span class="pill">Zoho &amp; Tally</span><span class="pill">WhatsApp</span>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top:34px;display:flex;flex-wrap:wrap;gap:12px;">
+        <a href="index.html#demo" class="btn btn-primary">Discuss Your Architecture &rarr;</a>
+        <a href="index.html#services" class="btn btn-outline">Explore All 8 Services</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div id="siteFooterHost"></div>
+
+<script src="data.js"></script>
+<script src="chrome.js"></script>
+<script>
+  (function () {
+    const T = window.TECHORBIT;
+    const grid = document.getElementById("trustCenterGrid");
+    if (!T || !grid) return;
+    grid.innerHTML = T.trustItems.map(item => {
+      const cls = item.status === "Implemented" ? "pill-emerald" : item.status === "Active Policy" ? "pill-cobalt" : "pill-signal";
+      return `
+        <div class="trust-card">
+          <div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;align-items:center;">
+            <span class="mono" style="font-size:0.68rem;color:var(--muted);text-transform:uppercase;">${item.tag}</span>
+            <span class="pill ${cls}">${item.status}</span>
+          </div>
+          <h3>${item.title}</h3>
+          <p>${item.body}</p>
+        </div>`;
+    }).join("");
+  })();
+</script>
+<script src="assistant.js"></script>
+</body>
+</html>
